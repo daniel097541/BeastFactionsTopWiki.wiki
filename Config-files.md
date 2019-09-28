@@ -1,5 +1,6 @@
 # Main config
-`debug: false
+```yaml
+debug: false
 my-sql-mode: true
 Instant-Top-DESCRIPTION: Instant top will make every change appear instantly in the top, this means that the top will be always updated!
 Instant-Top-WARNING: Instant top is a feature that will increase seriously the cpu ussage of the plugin! Dont use it if you dont have a good CPU!
@@ -48,4 +49,5 @@ my-sql-port: 3306
 my-sql-database: s16863_top
 my-sql-user: u16863_lkMtJC9q94
 my-sql-password: C1eJS0pBUrqX6jMn
-`
+
+```
