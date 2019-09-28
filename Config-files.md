@@ -1,10 +1,10 @@
 # Main config
 ```yaml
-debug: false
-my-sql-mode: true
+debug: false ##debug mode, dont touch this
+my-sql-mode: false  ## mysql mode
 Instant-Top-DESCRIPTION: Instant top will make every change appear instantly in the top, this means that the top will be always updated!
 Instant-Top-WARNING: Instant top is a feature that will increase seriously the cpu ussage of the plugin! Dont use it if you dont have a good CPU!
-use-instant-top: false
+use-instant-top: false ## instant mode, the top will instantly show changes WARNING could cause lag
 Command:
   Messages:
     no-permission-message: '&cYou dont have permission to perform this action!'
@@ -44,10 +44,10 @@ Messages:
     \n  &7- &bTotal Blocks value: &a$ &e{total_blocks} \n\n           &7 - &eChests\
     \ amount: &7{CHEST}\n           &7 - &eDispensers amount: &7{DISPENSER}\n    \
     \       &7 - &eDiamond Blocks amountt: &7{DIAMOND_BLOCK}\n\n"
-my-sql-host: 51.79.54.208
+my-sql-host: host
 my-sql-port: 3306
-my-sql-database: s16863_top
-my-sql-user: u16863_lkMtJC9q94
-my-sql-password: C1eJS0pBUrqX6jMn
+my-sql-database: databasename
+my-sql-user: user
+my-sql-password: password
 
 ```
