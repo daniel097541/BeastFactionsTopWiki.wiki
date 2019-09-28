@@ -7,6 +7,6 @@ The main purpose of this is getting all the information about where are the spaw
 
 
 
-## WARNINIG!!
+## WARNING!!
 Use this only once if the map of your factions server is already started!!! 
 
