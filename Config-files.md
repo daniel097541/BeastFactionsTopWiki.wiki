@@ -51,3 +51,35 @@ my-sql-user: user
 my-sql-password: password
 
 ```
+
+
+# Prices config
+
+```yaml
+Settings:
+  count-players-money-in-top: true ## show players money in top
+  count-koth-wins-in-top: true ## count koth wins
+  price-per-koth-win: 10000 ## price assigned to every koth win
+Prices:
+  Spawners:
+    ZOMBIE: 10000
+    CREEPER: 10000
+    VILLAGER: 10000
+    IRON_GOLEM: 10000
+    PIG_ZOMBIE: 10000
+    SKELETON: 10000
+    BLAZE: 10000
+    ENDERMAN: 10000
+    WITCH: 10000
+    CAVE_SPIDER: 10000
+    SLIME: 10000
+  Block-States:
+    CHEST: 100
+    DISPENSER: 100
+    HOPPER: 10000
+  Blocks:
+    dont-register-blocks-info: This feature allows you to not register blocks and do only register block states, blocks are harder to get from chunks and will cause the plugin to be slower while making calculations!
+    dont-register-blocks: true
+    DIAMOND_BLOCK: 10000
+
+```
